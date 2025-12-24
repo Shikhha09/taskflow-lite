@@ -1,0 +1,21 @@
+{
+  "name": "taskflow-lite",
+  "version": "1.0.0",
+  "description": "Your client-side task management solution",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8080 -o",
+    "dev": "npx http-server . -p 8080 -o -c-1",
+    "serve": "npx serve . -p 3000"
+  },
+  "keywords": [
+    "task-manager",
+    "todo",
+    "javascript",
+    "localStorage",
+    "vanilla-js"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
